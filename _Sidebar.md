@@ -19,6 +19,7 @@
 * **[☁️ Deployment Guide & Cloud Infra](Deployment-Guide-and-Cloud-Infrastructure)**
 * **[🔌 API Reference & Data Schemas](API-Reference-and-Schemas)**
 * **[🖥️ IBM Z & LinuxONE Architecture](IBM-Z-and-LinuxONE-Enterprise-Architecture)**
+* **[📜 Open-Source Resources & Attributions](Open-Source-Resources-and-Attributions)**
 
 ---
 
