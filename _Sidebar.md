@@ -18,6 +18,7 @@
 * **[📊 Real-World Case Studies & Field Graphs](Real-World-Case-Studies-and-Field-Simulations)**
 * **[☁️ Deployment Guide & Cloud Infra](Deployment-Guide-and-Cloud-Infrastructure)**
 * **[🔌 API Reference & Data Schemas](API-Reference-and-Schemas)**
+* **[🖥️ IBM Z & LinuxONE Architecture](IBM-Z-and-LinuxONE-Enterprise-Architecture)**
 
 ---
 
@@ -30,6 +31,7 @@
 ### 📋 Technical Badges
 * `Framework`: Next.js 16 (Turbopack)
 * `Backend`: FastAPI + Python 3.11
+* `Enterprise HW`: IBM LinuxONE / IBM Z (s390x)
 * `GIS Engine`: Leaflet + ESRI World Maps
 * `Audit`: SHA-256 Cryptographic Ledger
 * `Pipeline Latency`: 1,175 ms

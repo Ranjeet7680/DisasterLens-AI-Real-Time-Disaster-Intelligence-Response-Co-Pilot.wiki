@@ -126,3 +126,4 @@ graph TD
 10. **[Real-World Case Studies & Field Graphs](Real-World-Case-Studies-and-Field-Simulations)**: Empirical flood hydrograph response curves, evacuation efficiency graphs, and Ranchi field scenarios.
 11. **[Deployment Guide & Cloud Infrastructure](Deployment-Guide-and-Cloud-Infrastructure)**: Local setup (FastAPI + Next.js), Docker Compose, and Vercel cloud deployment.
 12. **[API Reference & Data Schemas](API-Reference-and-Schemas)**: Complete REST API documentation, WebSocket payloads, and SQLite database schema.
+13. **[IBM Z & LinuxONE Architecture](IBM-Z-and-LinuxONE-Enterprise-Architecture)**: s390x mainframe deployment, Telum on-chip AI acceleration, CPACF hardware cryptography, and seven-nines resiliency.
